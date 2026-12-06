@@ -375,6 +375,28 @@ header {
     color: var(--hover-text);
 }
 
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-tags span {
+    background-color: var(--background-color);
+    border: 1px solid var(--accent);
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Small grey note on a card, e.g. slow free hosting */
+.project-note {
+    font-size: 12px;
+    font-style: italic;
+    opacity: 0.7;
+}
+
 .about-me-heading {
     text-align: center;
     margin-bottom: 32px;
